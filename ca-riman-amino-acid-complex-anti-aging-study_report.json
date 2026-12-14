@@ -854,5 +854,9 @@
       ],
       "conclusion": "Le Complexe de 17 Acides Aminés de RIMAN Skincare démontre une performance sensorielle supérieure et une haute adéquation aux microclimats canadiens, notamment en matière de rétention d'humidité et d'absorption non grasse. Cependant, sa pénétration sur le marché est entravée par un déficit important de crédibilité concernant son efficacité comme alternative au rétinol et des préoccupations relatives à la transparence de la conformité de Santé Canada. Le NPS négatif reflète une base de consommateurs prudente qui valorise la sécurité mais exige des preuves cliniques plus solides. Les stratégies futures devraient se concentrer sur la diffusion de données cliniques robustes, l'amélioration de la confiance de marque grâce à des partenariats locaux et l'optimisation des canaux de distribution pour convertir les utilisateurs B2B à haute satisfaction en défenseurs grand public."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
